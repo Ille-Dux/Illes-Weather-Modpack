@@ -4,6 +4,11 @@ Ille's Weather Modpack is a modpack designed around realistic and optimized weat
 
 ---
 
+## Known Bugs
+- Crash Assitant pop-up when launching game, disapears after a few short seconds, and then launches the game.
+- Modpack may crash on first boot.
+
+---
 ## Testing Phase
 This is the modpack is still in the testing stage, so possible bugs, incompatibilities and performance issues may still unfortunately occur.
 
@@ -15,7 +20,7 @@ If you encounter any **crashes, bugs, broken features, or anything that seems od
 
 ## Version Information
 
-**Mod Latest Version:** `Alpha 1.3.0`  
+**Mod Latest Version:** `Alpha 1.4.0`  
 **Minecraft Version:** `1.21.1 & 1.21.11`  
 **Mod Loader:** `NeoForge & Fabric`  
 **Current Status:** `Alpha`
